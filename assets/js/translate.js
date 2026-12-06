@@ -1,37 +1,31 @@
-function setLanguage(langObj) {
-  document.querySelectorAll("[data-translate]").forEach(el => {
-    const key = el.getAttribute("data-translate");
-    if (langObj[key]) {
-      el.textContent = langObj[key];
+const dictionaries = { es: getLangES, en: getLangEN, ca: getLangCA };
+
+function loadLang(requestedLanguage) {
+  const language = Object.hasOwn(dictionaries, requestedLanguage) ? requestedLanguage : 'es';
+  const strings = dictionaries[language]();
+  document.documentElement.lang = language;
+
+  for (const element of document.querySelectorAll('[data-translate]')) {
+    element.textContent = strings[element.dataset.translate];
+  }
+  for (const [marker, attribute] of [
+    ['data-translate-alt', 'alt'],
+    ['data-translate-label', 'aria-label'],
+    ['data-translate-title', 'title'],
+    ['data-translate-content', 'content']
+  ]) {
+    for (const element of document.querySelectorAll(`[${marker}]`)) {
+      element.setAttribute(attribute, strings[element.getAttribute(marker)]);
     }
-  });
-}
-
-function loadLang(langCode) {
-  localStorage.setItem("lang", langCode);
-
-  let lang;
-  if (langCode === "en") {
-    lang = getLangEN();
-  } else if (langCode === "es") {
-    lang = getLangES();
+  }
+  for (const button of document.querySelectorAll('[data-lang]')) {
+    button.setAttribute('aria-pressed', button.dataset.lang === language);
   }
 
-  setLanguage(lang);
-  updateLangButtons(langCode);
-}
-
-function updateLangButtons(activeLang) {
-  document.querySelectorAll("[data-lang]").forEach(button => {
-    const langCode = button.getAttribute("data-lang");
-    if (langCode === activeLang) {
-      button.classList.add("btn-primary");
-      button.classList.remove("btn-success");
-      button.disabled = true;
-    } else {
-      button.classList.add("btn-success");
-      button.classList.remove("btn-primary");
-      button.disabled = false;
-    }
-  });
+  try {
+    localStorage.setItem('lang', language);
+  } catch {
+    // The displayed language is independent of storage.
+  }
+  document.dispatchEvent(new Event('site:language'));
 }
