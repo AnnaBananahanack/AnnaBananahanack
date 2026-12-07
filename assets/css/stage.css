@@ -337,3 +337,8 @@ body.onepage,.onepage .hero {overflow-x:clip}
   .onepage .hero h1::before {inset:-35% -4%}
 }
 @media(max-width:350px){.onepage .brand {font-size:0;gap:0}}
+/* Mobile hero: zoom on Anna's face and raised arm; the lower body fades under the logo. */
+@media(max-width:780px){
+  .onepage .hero-media {height:clamp(24rem,110vw,32rem);overflow:hidden}
+  .onepage .hero-media img {height:200%;object-position:51% 0}
+}
