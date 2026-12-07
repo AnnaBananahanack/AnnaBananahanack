@@ -20,7 +20,7 @@ function getLangEN() {
         agendaLabel: "Live dates",
         tickets: "Tickets",
         archiveTitle: "Past shows",
-        showFullArchive: "See all past shows",
+        showFullArchive: "See past shows",
         eventInfo: "Event listing",
         noConcerts: "New dates will be announced here.",
         liveHeading: "Anna live",
@@ -64,7 +64,7 @@ function getLangEN() {
         titleInfo1: "From Etta to Lizzo",
         subtitleInfo1: "Full Band",
         shortDescriptionInfo1: "From Etta James’s power to Lizzo’s energy, Anna celebrates the women who shaped soul and R&B.",
-        showDetail1: "Dusty Springfield, Joss Stone, Beyoncé and the girl groups of the 1950s come together in a show lasting up to two hours. Nine musicians breathe new life into the songs with a rhythm section, horns and backing vocals. Up to four dancers join the most energetic numbers. Anna leads the band with a repertoire born of her admiration for the great Black American vocalists who inspired her.",
+        showDetail1: "Dusty Springfield, Joss Stone, Beyoncé and the girl groups of the 1950s come together in a show lasting up to two hours. Nine musicians breathe new life into the songs with a rhythm section, horns and backing vocals. Anna leads the band with a repertoire born of her admiration for the great Black American vocalists who inspired her.",
         titleInfo2: "Between the Keys",
         subtitleInfo2: "A Tribute to Alicia Keys",
         shortDescriptionInfo2: "The essence of her songs in an intimate setting.",
@@ -86,8 +86,6 @@ That same nostalgia is present in the show’s format: powerful lead vocals, liv
 At the heart of the project is Anna, a versatile vocalist with a deeply expressive performance style. Her classical music training and experience as both singer and instrumentalist come together with a strong emotional connection to soul and R&B—born from a lifelong admiration for the great Black American voices. This influence shines through in every performance, where emotion and stage presence merge into a vibrant experience.
 
 “From Etta to Lizzo” is more than a concert, it's a celebration of soul, rhythm, and the power of women in music. A show created to move, inspire, and leave a lasting impression.`,
-        annaInfo:`Anna Bananahanack takes you on an exciting journey through soul and classic R&B, from the golden sounds of the 1950s to her own renditions of the '90s and 2000s.
-
-She is joined by a band of seasoned musicians with extensive experience in the national music scene. Their musical project stands out not only for its meticulously crafted arrangements—designed to deliver a powerful live performance—but also for the captivating stage presence of the full band.`
+        annaInfo: "I’ve always preferred listening to my favourite artists live. When I fall in love with a song, I look for every version that artist has ever performed on stage.\n\nThe great artists whose songs I cover work with musical directors who create specific arrangements for each occasion: galas, TV shows, tours or special concerts. That’s where you find true musical gems. For me, Alicia Keys is a great reference in this respect.\n\nWhen I put together a new show or add a song to my repertoire, I listen to every version I can find. I pick out what moves me in each one, reinterpret it and make it my own, building our own version together with my band.\n\nAnd that is exactly what defines From Etta to Lizzo. Every note, every accent, every silence and every transition between songs is carefully crafted. Nothing is there by chance.\n\nI don’t want the audience to simply hear one song after another. I want them to live an experience. A nostalgic journey through soul and R&B, through the songs that defined great eras of music and that, in some way, are also part of the story of our lives."
     };
 }

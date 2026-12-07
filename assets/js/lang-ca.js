@@ -20,7 +20,7 @@ function getLangCA() {
         agendaLabel: "Agenda",
         tickets: "Entrades",
         archiveTitle: "Concerts anteriors",
-        showFullArchive: "Veure tots els concerts anteriors",
+        showFullArchive: "Veure anteriors",
         eventInfo: "Fitxa del concert",
         noConcerts: "Aquí s’anunciaran les pròximes dates.",
         liveHeading: "L’Anna en directe",
@@ -64,7 +64,7 @@ function getLangCA() {
         titleInfo1: "From Etta to Lizzo",
         subtitleInfo1: "Full Band",
         shortDescriptionInfo1: "De la força d’Etta James a l’energia de Lizzo, l’Anna ret homenatge a les dones que han marcat el soul i l’R&B.",
-        showDetail1: "Dusty Springfield, Joss Stone, Beyoncé i els grups vocals femenins dels anys cinquanta comparteixen escenari en un espectacle de fins a dues hores. Nou músics donen nova vida al repertori amb secció rítmica, vents i cors. Fins a quatre ballarines se sumen als temes amb més empenta. Al capdavant de la banda, l’Anna posa veu a un repertori que neix de la seva admiració per les grans veus negres dels Estats Units.",
+        showDetail1: "Dusty Springfield, Joss Stone, Beyoncé i els grups vocals femenins dels anys cinquanta comparteixen escenari en un espectacle de fins a dues hores. Nou músics donen nova vida al repertori amb secció rítmica, vents i cors. Al capdavant de la banda, l’Anna posa veu a un repertori que neix de la seva admiració per les grans veus negres dels Estats Units.",
         titleInfo2: "Between the Keys",
         subtitleInfo2: "Homenatge a Alicia Keys",
         shortDescriptionInfo2: "L’essència de les seves cançons en un format íntim.",
@@ -74,6 +74,6 @@ function getLangCA() {
         shortDescriptionInfo3: "Grans cançons reinterpretades per al teu esdeveniment.",
         showDetail3: "El trio porta el pop, el soul i l’R&B a un format proper i ple de ritme. L’Anna fa seves cançons conegudes i juga amb els matisos de cada arranjament, des dels moments més íntims fins als que conviden a ballar.",
         longDescriptionInfo1: "«From Etta to Lizzo» celebra la força i la sensibilitat de les grans veus femenines, d’Etta James a Lizzo, passant per Dusty Springfield, Joss Stone, Beyoncé i els grups vocals femenins dels anys cinquanta. En un directe de fins a dues hores, nou músics amb una llarga trajectòria donen vida a versions plenes de caràcter. La secció rítmica, els vents i els cors treballen cada detall del so. Fins a quatre ballarines acompanyen els temes més enèrgics, amb l’esperit dels grans espectacles nord-americans d’R&B. Són cançons que ens tornen a la infantesa, a l’adolescència, a un record que crèiem oblidat. La veu de l’Anna, versàtil i plena de matisos, recull tant la seva experiència de cantant i instrumentista com l’admiració que sent per les grans veus negres dels Estats Units. Una celebració del soul, del ritme i de la força de les dones en la música.",
-        annaInfo: "L’Anna Bananahanack et convida a fer un viatge pel soul i l’R&B, des dels clàssics dels anys cinquanta fins a les versions dels noranta i dels dos mil. L’acompanya una banda de músics amb una llarga trajectòria a l’escena del país.\n\nEls arranjaments, pensats per donar força al directe, i la posada en escena de tota la banda donen caràcter a la seva proposta."
+        annaInfo: "Sempre he preferit escoltar els meus artistes preferits en directe. Quan una cançó m’enamora, busco totes les versions que aquell artista ha interpretat dalt d’un escenari.\n\nLes grans artistes que versiono compten amb directors musicals que creen arranjaments específics per a cada ocasió: gales, programes de televisió, gires o concerts especials. És aquí on es troben autèntiques joies musicals. L’Alicia Keys és, per a mi, un gran referent en aquest sentit.\n\nQuan plantejo un nou espectacle o incorporo una cançó al meu repertori, escolto totes les versions possibles. Selecciono allò que m’emociona de cadascuna, ho reinterpreto i ho porto al meu terreny, i construeixo amb la meva banda la nostra pròpia versió.\n\nI això és precisament el que defineix From Etta to Lizzo. Cada nota, cada accent, cada silenci i cada transició entre cançons estan cuidats al detall. Res no hi és per casualitat.\n\nNo vull que el públic simplement escolti una successió de cançons. Vull que visqui una experiència. Un viatge nostàlgic a través del soul i l’R&B, per aquelles cançons que van marcar grans èpoques de la música i que, d’alguna manera, també formen part de la història de les nostres vides."
     };
 }

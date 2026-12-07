@@ -21,10 +21,7 @@ for (const show of pastShows.reverse()) {
 }
 document.querySelector('#sin-fechas').hidden = upcoming.children.length > 0;
 
-const fullArchive = document.querySelector('#archivo-completo');
-const olderShows = [...archive.children].slice(3);
-fullArchive.querySelector('ul').append(...olderShows);
-fullArchive.hidden = olderShows.length === 0;
+document.querySelector('#anteriores').hidden = archive.children.length === 0;
 
 function localizeConcerts() {
   const language = document.documentElement.lang;

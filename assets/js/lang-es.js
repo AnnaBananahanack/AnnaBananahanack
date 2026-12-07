@@ -20,7 +20,7 @@ function getLangES() {
         agendaLabel: "Agenda",
         tickets: "Entradas",
         archiveTitle: "Conciertos anteriores",
-        showFullArchive: "Ver todos los conciertos anteriores",
+        showFullArchive: "Ver anteriores",
         eventInfo: "Ficha del concierto",
         noConcerts: "Las próximas fechas se anunciarán aquí.",
         liveHeading: "Anna en directo",
@@ -64,7 +64,7 @@ function getLangES() {
         titleInfo1: "From Etta to Lizzo",
         subtitleInfo1: "Full Band",
         shortDescriptionInfo1: "De la fuerza de Etta James a la energía de Lizzo, Anna celebra a las mujeres que han marcado el soul y el R&B.",
-        showDetail1: "Dusty Springfield, Joss Stone, Beyoncé y los grupos vocales femeninos de los años 50 se encuentran en un espectáculo de hasta dos horas. Nueve músicos dan nueva vida al repertorio con sección rítmica, vientos y coros. Hasta cuatro bailarinas se suman a los temas más enérgicos. Al frente, Anna pone voz a un repertorio nacido de su admiración por las grandes voces negras estadounidenses.",
+        showDetail1: "Dusty Springfield, Joss Stone, Beyoncé y los grupos vocales femeninos de los años 50 se encuentran en un espectáculo de hasta dos horas. Nueve músicos dan nueva vida al repertorio con sección rítmica, vientos y coros. Al frente, Anna pone voz a un repertorio nacido de su admiración por las grandes voces negras estadounidenses.",
         titleInfo2: "Between the Keys",
         subtitleInfo2: "Homenaje a Alicia Keys",
         shortDescriptionInfo2: "La esencia de sus canciones en un formato íntimo.",
@@ -86,8 +86,6 @@ Esa misma nostalgia se respira también en el formato del show: grandes voces, m
 Al frente del proyecto, Anna aporta una voz versátil y una interpretación llena de matices. Su formación musical y su recorrido como cantante e instrumentista en distintas formaciones se combinan con una profunda conexión con el soul y el R&B, fruto de su admiración por las grandes voces negras americanas. Esa influencia se refleja en cada interpretación, donde emoción y presencia escénica se funden en una experiencia vibrante.
 
 “From Etta to Lizzo” no es sólo un concierto: es una celebración del soul, del ritmo y del poder femenino en la música. Un espectáculo creado para emocionar, impactar y dejar huella.`,
-        annaInfo:`Anna Bananahanack te lleva en un emocionante viaje desde el soul y el R&B más clásico de los años 50 hasta sus versiones de los 90 y 2000, junto a su banda, formada por músicos de gran trayectoria dentro de la escena nacional.
-
-Su propuesta musical destaca tanto por los arreglos musicales, muy cuidados y pensados para ofrecer un directo muy potente, como por la puesta en escena del conjunto completo de la banda.`
+        annaInfo: "Siempre he preferido escuchar a mis artistas favoritos en directo. Cuando una canción me enamora, busco todas las versiones que ese artista ha interpretado sobre un escenario.\n\nLas grandes artistas a las que versiono cuentan con directores musicales que crean arreglos específicos para cada ocasión: galas, programas de televisión, giras o conciertos especiales. Es ahí donde se encuentran auténticas joyas musicales. Alicia Keys es, para mí, una gran referente en este sentido.\n\nCuando planteo un nuevo show o incorporo una canción a mi repertorio, escucho todas las versiones posibles. Selecciono aquello que me emociona de cada una, lo reinterpreto y lo llevo a mi terreno, construyendo junto a mi banda nuestra propia versión.\n\nY eso es precisamente lo que define From Etta to Lizzo. Cada nota, cada acento, cada silencio y cada transición entre canciones están cuidados al detalle. Nada está ahí por casualidad.\n\nNo quiero que el público simplemente escuche una sucesión de canciones. Quiero que viva una experiencia. Un viaje nostálgico a través del soul y el R&B, por aquellas canciones que marcaron grandes épocas de la música y que, de alguna manera, también forman parte de la historia de nuestras vidas."
     };
 }

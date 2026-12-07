@@ -72,3 +72,11 @@ if (photoStrip) {
   updateGalleryControls();
   controls.hidden = false;
 }
+
+// Let the top bar float over the hero and gain a frosted backdrop once the page scrolls.
+const topbar = document.querySelector('.onepage .topbar');
+if (topbar) {
+  const updateTopbar = () => topbar.classList.toggle('scrolled', window.scrollY > 24);
+  window.addEventListener('scroll', updateTopbar, { passive: true });
+  updateTopbar();
+}
