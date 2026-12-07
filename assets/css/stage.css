@@ -32,7 +32,7 @@ h3 {line-height:1.15}
 .language [aria-pressed=true] {background:#f5cf73;color:var(--ink)}
 .hero {position:relative;display:grid;grid-template-columns:1fr .95fr;grid-template-rows:1fr auto;align-items:center;gap:1rem 5%;width:min(90%,77rem);margin:auto;padding-block:clamp(2rem,4vw,4rem)}
 .hero-copy {padding-block:2rem 0}
-.hero h1 img {width:100%}
+.hero h1 img {width:100%;height:auto}
 .motto,.eyebrow {font-weight:750;text-transform:uppercase;letter-spacing:.15em;font-size:.75rem}
 .motto {margin:1.3rem 0 2rem;color:var(--purple);letter-spacing:.28em}
 .hero-intro {max-width:34ch;font-size:clamp(1.05rem,2vw,1.48rem);line-height:1.45}
@@ -259,9 +259,8 @@ details[open]::details-content {height:auto;opacity:1}
 .onepage .concerts::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--night) 0%,#161020d9 22%,#1e1430e6 60%,var(--night) 100%),url(../img/media/MediaFoto37.jpg) center 30%/cover no-repeat;opacity:.95}
 .onepage .concerts::after {content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 60% 55% at 85% 45%,#de0e7826,transparent 70%),radial-gradient(ellipse 50% 60% at 10% 70%,#442d7640,transparent 70%)}
 .archive {border:0;border-top:1px solid #ffffff40;margin-top:.5rem}
-.archive summary {display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 0;list-style:none;font-size:1.05rem}
+.archive summary {display:flex;align-items:center;justify-content:flex-start;gap:.65rem;padding:1.1rem 0;list-style:none;font-size:1.05rem}
 .archive summary::-webkit-details-marker {display:none}
-.archive summary .toggle {width:2rem;height:2rem}
 .archive summary:hover {color:#f5cf73}
 .archive[hidden] {display:none}
 .archive-list li {border-top:1px solid #ffffff1f}
@@ -290,12 +289,11 @@ details[open]::details-content {height:auto;opacity:1}
 .show-film {padding-bottom:30svh}
 .show-film::after {content:"";position:absolute;inset:auto 0 0;height:48svh;background:linear-gradient(0deg,var(--night) 0%,#161020e6 30%,#16102080 60%,transparent 100%);pointer-events:none}
 .media-band {margin-top:-1px}
-.archive summary .toggle {flex:none;position:relative;display:block;width:2rem;height:2rem;border-radius:50%}
-.archive summary .toggle::before,.archive summary .toggle::after {content:"";position:absolute;left:50%;top:50%;width:.8rem;height:2px;margin:-1px 0 0 -.4rem;border-radius:2px;background:currentColor}
-.archive summary .toggle::after {transform:rotate(90deg)}
 .onepage .hero h1 {position:relative;isolation:isolate;width:min(100%,36rem);padding:0;background:none;border-radius:0}
 .onepage .hero h1::before {content:"";position:absolute;inset:-55% -22%;z-index:-1;background:radial-gradient(closest-side,#eee3f3a6,#eee3f359 45%,#de0e7826 72%,transparent);filter:blur(10px);animation:logo-halo 6s ease-in-out infinite alternate}
 .onepage .hero h1 img {width:100%;height:auto;filter:drop-shadow(0 0 1.5px #fff9efe6) drop-shadow(0 0 8px #f3e8ffb3) drop-shadow(0 0 32px #de0e7840);animation:logo-in 1.3s var(--ease) both}
 @keyframes logo-in {from {opacity:0;transform:translateY(.8rem) scale(.96);filter:blur(6px)} to {opacity:1;transform:none}}
 @keyframes logo-halo {from {opacity:.65;transform:scale(.94)} to {opacity:1;transform:scale(1.06)}}
 @media(max-width:780px){.onepage .hero h1 {width:min(100%,24rem)}}
+.archive summary::before {content:"";flex:none;width:0;height:0;border-block:.36rem solid transparent;border-left:.55rem solid currentColor;transition:transform .3s var(--ease)}
+.archive[open] summary::before {transform:rotate(90deg)}
