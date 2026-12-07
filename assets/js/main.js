@@ -80,3 +80,16 @@ if (topbar) {
   window.addEventListener('scroll', updateTopbar, { passive: true });
   updateTopbar();
 }
+
+// Compact mobile menu: the burger opens the nav as a panel under the top bar.
+const menuToggle = document.querySelector('.menu-toggle');
+if (topbar && menuToggle) {
+  const setMenu = open => {
+    topbar.classList.toggle('menu-open', open);
+    menuToggle.setAttribute('aria-expanded', String(open));
+  };
+  menuToggle.addEventListener('click', () => setMenu(!topbar.classList.contains('menu-open')));
+  topbar.querySelectorAll('.nav a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') setMenu(false); });
+  document.addEventListener('click', event => { if (!topbar.contains(event.target)) setMenu(false); });
+}

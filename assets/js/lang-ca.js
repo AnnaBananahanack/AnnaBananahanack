@@ -2,6 +2,7 @@ function getLangCA() {
     return {
         skipMain: "Salta al contingut",
         mainNav: "Navegació principal",
+        menuLabel: "Menú",
         languageLabel: "Idioma",
         navShows: "Espectacles",
         navConcerts: "Concerts",

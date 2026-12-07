@@ -2,6 +2,7 @@ function getLangES() {
     return {
         skipMain: "Saltar al contenido",
         mainNav: "Navegación principal",
+        menuLabel: "Menú",
         languageLabel: "Idioma",
         navShows: "Shows",
         navConcerts: "Conciertos",

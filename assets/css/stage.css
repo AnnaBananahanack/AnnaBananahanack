@@ -309,3 +309,31 @@ details[open]::details-content {height:auto;opacity:1}
   #show-2 .scene-lead,#show-2 .scene-description {margin-left:auto}
 }
 html:has(body.onepage) {background:#161020;color-scheme:dark}
+#show-1 h3 {color:#de0f78}
+#show-2 h3 {color:#d3a42a}
+#show-3 h3 {color:#943160}
+/* Mobile: no sideways scroll, and a compact top bar with a burger menu. */
+body.onepage,.onepage .hero {overflow-x:clip}
+.menu-toggle {display:none}
+@media(max-width:780px){
+  .onepage .topbar-inner {display:flex;align-items:center;gap:.6rem}
+  .onepage .brand {margin-right:auto;min-width:0;white-space:nowrap}
+  .onepage .topbar .language button {padding:.4rem .5rem;font-size:.75rem}
+  .menu-toggle {display:grid;place-items:center;flex:none;width:2.6rem;height:2.6rem;padding:0;border:1px solid #fff9ef40;border-radius:50%;background:#ffffff12;color:inherit;cursor:pointer}
+  .menu-toggle span,.menu-toggle span::before,.menu-toggle span::after {display:block;width:1.05rem;height:2px;border-radius:2px;background:currentColor;transition:transform .3s var(--ease),opacity .2s}
+  .menu-toggle span {position:relative}
+  .menu-toggle span::before,.menu-toggle span::after {content:"";position:absolute;left:0}
+  .menu-toggle span::before {top:-.36rem}
+  .menu-toggle span::after {top:.36rem}
+  .menu-open .menu-toggle span {background:transparent}
+  .menu-open .menu-toggle span::before {transform:translateY(.36rem) rotate(45deg)}
+  .menu-open .menu-toggle span::after {transform:translateY(-.36rem) rotate(-45deg)}
+  .onepage .topbar .nav {position:absolute;top:100%;left:0;right:0;display:grid;gap:0;padding:.4rem 6% 1.2rem;font-size:1.05rem;background:linear-gradient(180deg,#1a1128f2,#1a1128e6);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid #fff9ef1a;box-shadow:0 18px 30px -20px #000;opacity:0;visibility:hidden;transform:translateY(-.5rem);transition:opacity .3s,transform .3s var(--ease),visibility 0s .3s}
+  .onepage .topbar.menu-open .nav {opacity:1;visibility:visible;transform:none;transition:opacity .3s,transform .3s var(--ease)}
+  .onepage .topbar .nav a {padding:.8rem 0;border-bottom:1px solid #fff9ef14}
+  .onepage .topbar .nav a:last-child {border-bottom:0}
+  .onepage .topbar .nav a::after {display:none}
+  .onepage .topbar.menu-open {background:#1a1128f2}
+  .onepage .hero h1::before {inset:-35% -4%}
+}
+@media(max-width:350px){.onepage .brand {font-size:0;gap:0}}
