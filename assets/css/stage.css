@@ -274,7 +274,7 @@ details[open]::details-content {height:auto;opacity:1}
 .media-band {position:relative;background:linear-gradient(180deg,var(--night) 0%,#16102000 22%,#16102000 72%,var(--night) 100%),radial-gradient(ellipse 70% 60% at 80% 35%,#713354b3,transparent 70%),radial-gradient(ellipse 60% 70% at 15% 55%,#50317ecc,transparent 70%),var(--plum)}
 .artist-scene {background:var(--night)}
 .artist-scene::before {background:linear-gradient(180deg,var(--night) 0%,transparent 20%),linear-gradient(0deg,var(--night) 0%,#161020d9 22%,transparent 60%),linear-gradient(90deg,#161020f2 0%,#161020c4 38%,#16102033 68%,transparent 85%)}
-.booking-section {background:linear-gradient(180deg,var(--night) 0%,#16102000 35%),radial-gradient(ellipse 70% 60% at 15% 45%,#56347b99,transparent 70%),radial-gradient(ellipse 50% 50% at 90% 80%,#de0e781f,transparent 70%),var(--plum)}
+.booking-section {background:linear-gradient(180deg,var(--night) 0%,#16102000 35%),linear-gradient(0deg,var(--plum) 0%,#24173300 35%),radial-gradient(ellipse 70% 60% at 15% 45%,#56347b99,transparent 70%),radial-gradient(ellipse 45% 45% at 88% 55%,#de0e781f,transparent 70%),var(--plum)}
 .onepage .site-footer {border-top:0;background:linear-gradient(180deg,var(--plum),var(--night))}
 .onepage .site-footer .footer-inner {border-top:1px solid #fff9ef1f;padding-top:1.5rem}
 @media(max-width:780px){
@@ -290,10 +290,22 @@ details[open]::details-content {height:auto;opacity:1}
 .show-film::after {content:"";position:absolute;inset:auto 0 0;height:48svh;background:linear-gradient(0deg,var(--night) 0%,#161020e6 30%,#16102080 60%,transparent 100%);pointer-events:none}
 .media-band {margin-top:-1px}
 .onepage .hero h1 {position:relative;isolation:isolate;width:min(100%,36rem);padding:0;background:none;border-radius:0}
-.onepage .hero h1::before {content:"";position:absolute;inset:-55% -22%;z-index:-1;background:radial-gradient(closest-side,#eee3f3a6,#eee3f359 45%,#de0e7826 72%,transparent);filter:blur(10px);animation:logo-halo 6s ease-in-out infinite alternate}
-.onepage .hero h1 img {width:100%;height:auto;filter:drop-shadow(0 0 1.5px #fff9efe6) drop-shadow(0 0 8px #f3e8ffb3) drop-shadow(0 0 32px #de0e7840);animation:logo-in 1.3s var(--ease) both}
+.onepage .hero h1::before {content:"";position:absolute;inset:-35% -12%;z-index:-1;background:radial-gradient(closest-side,#eee3f32e,transparent 80%);pointer-events:none}
+.onepage .hero h1 img {width:100%;height:auto;animation:logo-in 1.3s var(--ease) both}
 @keyframes logo-in {from {opacity:0;transform:translateY(.8rem) scale(.96);filter:blur(6px)} to {opacity:1;transform:none}}
 @keyframes logo-halo {from {opacity:.65;transform:scale(.94)} to {opacity:1;transform:scale(1.06)}}
 @media(max-width:780px){.onepage .hero h1 {width:min(100%,24rem)}}
 .archive summary::before {content:"";flex:none;width:0;height:0;border-block:.36rem solid transparent;border-left:.55rem solid currentColor;transition:transform .3s var(--ease)}
 .archive[open] summary::before {transform:rotate(90deg)}
+@media(min-width:781px){
+  .artist-scene > img {left:auto;right:0;width:62%;object-position:50% 18%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 38%);mask-image:linear-gradient(90deg,transparent 0%,#000 38%)}
+  .artist-scene::before {background:linear-gradient(180deg,var(--night) 0%,transparent 18%),linear-gradient(0deg,var(--night) 0%,#161020b3 16%,transparent 45%),linear-gradient(90deg,#161020e6 0%,#161020b3 38%,transparent 62%)}
+}
+.playing .scene {min-height:78svh}
+.playing .scene + .scene {margin-top:-8svh}
+@media(min-width:781px){
+  #show-2 .scene-copy {justify-self:end;text-align:right;position:relative}
+  #show-2 .scene-copy::before {content:"";position:absolute;inset:-25% -12% -20% -30%;z-index:-1;background:radial-gradient(closest-side,#161020d9,#16102080 60%,transparent);pointer-events:none}
+  #show-2 .scene-lead,#show-2 .scene-description {margin-left:auto}
+}
+html:has(body.onepage) {background:#161020;color-scheme:dark}
